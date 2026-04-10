@@ -1,0 +1,1 @@
+Create a remote repository on github and push your local project (including all commits) to the remote repository. show the commands used.
